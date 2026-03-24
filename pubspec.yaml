@@ -1,0 +1,28 @@
+name: agendafbm
+description: "Agenda multiusuario con Firebase Cloud y Memoria Local"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.6
+  
+  # Motores de la Nube de Google
+  firebase_core: ^3.0.0
+  cloud_firestore: ^5.0.0
+  
+  # Lógica de fechas y persistencia (ESTAS FALTABAN)
+  intl: ^0.19.0
+  shared_preferences: ^2.2.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true

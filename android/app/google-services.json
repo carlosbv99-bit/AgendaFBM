@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "418273718588",
+    "project_id": "agendafbm-50021",
+    "storage_bucket": "agendafbm-50021.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:418273718588:android:8d522f35000fcbb5976e39",
+        "android_client_info": {
+          "package_name": "com.agendafbm.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAsrh0FTeyM85rTBBVrMHWYyF3inONps1o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
